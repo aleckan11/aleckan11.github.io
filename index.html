@@ -45,9 +45,9 @@
 							<p>Student | Debater | Amateur Developer</p>
 							<hr />
 								<ul class="alt">
-									
+									<a href="about.html" class="button">About</a>
 									<a href="assets/Alexander Kan.pdf" class="button">Resume</a>
-									
+									<a href="blog.html" class="button">Blog</a>
 								</ul>
 							<hr />
 
@@ -111,6 +111,9 @@
 		<!-- Scripts -->
 			<!--[if lte IE 8]><script src="assets/js/respond.min.js"></script><![endif]-->
 			<script>
+				window.addEventListener("beforeunload", function () {
+					document.body.classList.add("animate-out");
+				});
 				if ('addEventListener' in window) {
 					window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-loading\b/, ''); });
 					document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
