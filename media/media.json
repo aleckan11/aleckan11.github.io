@@ -1,0 +1,23 @@
+{
+  "hero": [
+    {"name": "half-dome", "caption": "Half Dome, Yosemite"}
+  ],
+  "photos": [
+    {"name": "tel-aviv-at-night", "w": 5184, "h": 3456, "caption": "Tel Aviv at night", "big": true},
+    {"name": "masada", "w": 5184, "h": 3456, "caption": "Masada"},
+    {"name": "church-dome-jerusalem", "w": 5184, "h": 3456, "caption": "Church dome, Jerusalem", "big": true},
+    {"name": "haifa", "w": 5184, "h": 3456, "caption": "Haifa"},
+    {"name": "sunset-nitzana", "w": 5184, "h": 3456, "caption": "Sunset, Nitzana", "big": true},
+    {"name": "jerusalem", "w": 5184, "h": 3456, "caption": "Jerusalem"},
+    {"name": "tel-aviv", "w": 5116, "h": 3411, "caption": "Tel Aviv"},
+    {"name": "tel-aviv-at-dusk", "w": 12189, "h": 3012, "caption": "Tel Aviv at dusk"},
+    {"name": "lunar-eclipse-tel-aviv", "w": 5184, "h": 3456, "caption": "Lunar eclipse, Tel Aviv"},
+    {"name": "half-dome-yosemite", "w": 2592, "h": 1728, "caption": "Half Dome, Yosemite"},
+    {"name": "tel-aviv-tower", "w": 5184, "h": 3456, "caption": "Tel Aviv tower"},
+    {"name": "jaffa", "w": 5184, "h": 3456, "caption": "Jaffa"},
+    {"name": "nitzana", "w": 5184, "h": 3456, "caption": "Nitzana"},
+    {"name": "tel-aviv-after-dark", "w": 5164, "h": 3443, "caption": "Tel Aviv after dark"},
+    {"name": "dusk-nitzana", "w": 5184, "h": 3456, "caption": "Dusk, Nitzana"},
+    {"name": "berkeley", "w": 3264, "h": 2448, "caption": "Berkeley"}
+  ]
+}
