@@ -68,7 +68,7 @@ h2+.row{padding-top:clamp(32px,4vw,56px)}
 .row div p{margin-top:.45em;max-width:42em}
 
 footer{background:var(--sky);padding:clamp(48px,7vw,96px) var(--gut) clamp(28px,3vw,40px)}
-footer>*{max-width:1240px;margin-inline:auto}
+footer>*{max-width:1240px}
 footer .mail{display:block;width:fit-content;font-size:clamp(24px,4.6vw,60px);line-height:1.1;letter-spacing:-.02em;font-weight:600;overflow-wrap:anywhere}
 footer .links{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:clamp(28px,4vw,56px)}
 footer .links a{padding:10px 0}
