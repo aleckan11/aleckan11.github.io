@@ -5,7 +5,7 @@ const make = (tag, props = {}) => Object.assign(document.createElement(tag), pro
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Words under the name
-const words = ['Trader', 'Developer', 'Data Scientist', 'Economist', 'Debater', 'Statistician', 'Golden Bear'];
+const words = ['Trader', 'Developer', 'Data Scientist', 'Economist', 'Debater', 'Statistician'];
 const word = $('.word span');
 if (!still && word.animate) {
   let i = 0;
@@ -24,14 +24,14 @@ if (!still && word.animate) {
   setTimeout(next, 2200);
 }
 
-// Rotating timelapses: a video plays once through, a still moves for 12 seconds.
+// Timelapses rotate, each playing once through. A single one repeats.
 const hero = $('.hero');
 const setUpHero = list => {
-  const seconds = 12;
+  const wait = 12; // seconds on a clip the browser won't play
   const slides = list.map((item, i) => {
     let el = i ? null : $('.slide');
     if (!el) {
-      el = make('div', { className: 'slide ' + item.type });
+      el = make('div', { className: 'slide' });
       $('.reel').before(el);
     }
     const li = make('li');
@@ -46,28 +46,24 @@ const setUpHero = list => {
   const load = s => {
     if (s.el.firstElementChild) return;
     const src = 'media/' + s.name;
-    if (s.type === 'video') {
-      const v = make('video', { muted: true, playsInline: true, preload: 'auto', poster: src + '.jpg', src: src + '.mp4' });
-      s.el.append(v);
-    } else s.el.append(make('img', { src: src + '.webp', alt: '' }));
+    s.el.append(make('video', { muted: true, playsInline: true, preload: 'auto', poster: src + '.jpg', src: src + '.mp4' }));
   };
   const video = s => s.el.querySelector('video');
   const play = () => {
     const v = video(slides[now]);
-    if (v) playing ? v.play().catch(() => {}) : v.pause();
+    playing ? v.play().catch(() => {}) : v.pause();
   };
   const show = i => {
     const old = slides[now];
-    slides.forEach(s => { s.el.classList.remove('on', 'out'); s.button.style.removeProperty('--p'); s.button.removeAttribute('aria-current'); });
-    if (old !== slides[i]) old.el.classList.add('out');
+    slides.forEach(s => { s.el.classList.remove('on'); s.button.style.removeProperty('--p'); s.button.removeAttribute('aria-current'); });
+    if (old === slides[i]) old.el.animate([{ opacity: 0 }, { opacity: 1 }], 1400);
     now = i;
     time = 0;
     const s = slides[i];
     load(s);
     s.el.classList.add('on');
     s.button.setAttribute('aria-current', 'true');
-    const v = video(s);
-    if (v) v.currentTime = 0;
+    video(s).currentTime = 0;
     play();
     if (still) s.button.style.setProperty('--p', 1);
   };
@@ -76,13 +72,13 @@ const setUpHero = list => {
     last = t;
     if (playing) {
       const s = slides[now], v = video(s);
-      // If the browser refuses to play a video (low power mode), it counts as a still.
-      const running = v && !v.paused;
-      time = running ? v.currentTime : v && v.ended ? Infinity : time + gap;
-      const length = running && v.duration ? v.duration : seconds;
+      // In low power mode a browser may refuse to play: show the first frame for a while instead.
+      const running = !v.paused;
+      time = running ? v.currentTime : v.ended ? Infinity : time + gap;
+      const length = running && v.duration ? v.duration : wait;
       s.button.style.setProperty('--p', Math.min(1, time / length));
       if (length - time < 6) load(slides[(now + 1) % slides.length]);
-      if (time >= length - (v ? 1.2 : 0)) show((now + 1) % slides.length);
+      if (time >= length - (slides.length > 1 ? 1.2 : 0)) show((now + 1) % slides.length);
     }
     requestAnimationFrame(tick);
   };
@@ -95,7 +91,7 @@ const setUpHero = list => {
   toggle.hidden = still;
   label();
   slides[0].button.setAttribute('aria-current', 'true');
-  if (still) { video(slides[0])?.pause(); slides[0].button.style.setProperty('--p', 1); }
+  if (still) { video(slides[0]).pause(); slides[0].button.style.setProperty('--p', 1); }
   else requestAnimationFrame(t => { last = t; tick(t); });
 };
 

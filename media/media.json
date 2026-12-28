@@ -1,8 +1,6 @@
 {
   "hero": [
-    {"name": "half-dome", "type": "video", "caption": "Half Dome, Yosemite"},
-    {"name": "hero-tel-aviv-dusk", "type": "pan", "caption": "Tel Aviv at dusk"},
-    {"name": "hero-tel-aviv-night", "type": "zoom", "caption": "Tel Aviv at night"}
+    {"name": "half-dome", "caption": "Half Dome, Yosemite"}
   ],
   "photos": [
     {"name": "tel-aviv-at-night", "w": 5184, "h": 3456, "caption": "Tel Aviv at night", "big": true},

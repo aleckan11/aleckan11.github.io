@@ -43,7 +43,7 @@ def clip(src, name):
                     "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out), "-frames:v", "1", "-q:v", "4",
                     str(MEDIA / f"{name}.jpg")], check=True)
-    return {"name": name, "type": "video"}
+    return {"name": name}
 
 
 if __name__ == "__main__":
