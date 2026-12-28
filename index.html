@@ -1,416 +1,135 @@
-<!DOCTYPE HTML>
-
-<html>
-
-<!-- favicon -->
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alec Kan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alec Kan: trading, data, and photography.">
+<meta name="theme-color" content="#1c2340">
+<meta property="og:title" content="Alec Kan">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.aleckan.com/">
+<meta property="og:image" content="https://www.aleckan.com/media/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.aleckan.com/">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-<meta name="msapplication-TileColor" content="#da532c">
-<meta name="theme-color" content="#ffffff">
-<meta charset="UTF-8">
-<meta name="google" content="notranslate">
-<meta http-equiv="Content-Language" content="en">
+<link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-116705163-1"></script>
-<script>
-	window.dataLayer = window.dataLayer || [];
-	function gtag(){dataLayer.push(arguments);}
-	gtag('js', new Date());
-	gtag('config', 'UA-116705163-1');
+<div class="hero">
+  <div class="slide video on"><video src="media/half-dome.mp4" poster="media/half-dome.jpg" autoplay muted playsinline></video></div>
+  <header>
+    <nav><a href="#about">About</a><a href="#photos">Photos</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    <h1>Alec Kan</h1>
+    <p class="word"><span>Trader</span></p>
+  </header>
+  <div class="reel">
+    <ul aria-label="Scenes"></ul>
+    <button type="button" aria-label="Pause">
+      <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+      <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+    </button>
+  </div>
+</div>
 
-</script>
+<main>
+<section class="about" id="about">
+  <div>
+    <img src="media/alec.webp" width="800" height="800" alt="Alec in front of red canyon walls" loading="lazy">
+    <div>
+      <h2>Hi, I'm Alec.</h2>
+      <p>I studied Statistics, Data Science and Economics at UC Berkeley, then went to Philadelphia to work as a trader.</p>
+      <p>I love to argue, am an avid tennis player, and can recite the first eighty-one digits of π.</p>
+    </div>
+  </div>
+</section>
 
-	<head>
-		<!-- Navbar -->
-		<title>Alec Kan</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
+<section class="photos" id="photos">
+  <h2>Photos</h2>
+  <div class="grid"></div>
+</section>
 
-		<!-- Header -->
-			<header id="header">
-				<video playsinline="playsinline" autoplay="autoplay" muted="muted">
-    <source src="images/bg_crop.mp4">
-  </video>
-				<div class="inner">
-					<a href="#" class="image avatar"><img src="images/sproul.jpg" alt="" /> <h1><strong>Alec Kan</strong></a></h1>
-						<section class="cd-intro">
-								<h4 class="cd-headline clip is-full-width">
-									<span class="cd-words-wrapper" style="position:relative;left:0px;">
-										<b class="is-visible">Student</b>
-										<b>Developer</b>
-										<b>Data Scientist</b>
-										<b>Economist</b>
-										<b>Debater</b>
-										<b>Trader</b>
-										<b>Statistician</b>
-										<b>Golden Bear</b>
-									</span>
-								</h4>
-							</section>
-				</div>
-			</header>
+<section class="past" id="experience">
+  <h2>Experience</h2>
+  <div class="row">
+    <p>Summer 2019<br>Philadelphia, PA</p>
+    <div>
+      <h3><a href="https://www.sig.com">Susquehanna International Group</a></h3>
+      <p>Quantitative Trader Intern. Learned options pricing theory and poker through lectures and open outcry mock trading, shadowed traders on the Macro Trading Desk, and used natural language processing to classify news headlines.</p>
+    </div>
+  </div>
+  <div class="row">
+    <p>2017 to 2020<br>Berkeley, CA</p>
+    <div>
+      <h3><a href="https://data.berkeley.edu/">UC Berkeley Division of Data Sciences</a></h3>
+      <p>Team Lead. Worked with faculty to bring data science into the classroom, led the team building modules for History 159B and Rhetoric 1A, and created content for LS88, Sports Analytics.</p>
+    </div>
+  </div>
+  <div class="row">
+    <p>Summer 2018<br>Tel Aviv, Israel</p>
+    <div>
+      <h3>Cred, Barclays/Techstars Accelerator</h3>
+      <p>Data Science Intern. Matched equities to people's individual traits for personalized portfolios, improved the scoring algorithm behind it, and worked on the API used by financial institutions.</p>
+    </div>
+  </div>
+  <div class="row">
+    <p>Summer 2017<br>Youngstown, OH</p>
+    <div>
+      <h3>Morgan Stanley</h3>
+      <p>Intern in wealth management. Created client reports, ran portfolio assessments, and built filters to better monitor investment decisions.</p>
+    </div>
+  </div>
 
+  <h2>Education</h2>
+  <div class="row">
+    <p>2016 to 2020</p>
+    <div>
+      <h3><a href="https://www.berkeley.edu">University of California, Berkeley</a></h3>
+      <p>B.A. in Statistics, Data Science, and Economics (Honors).</p>
+      <p>Thesis, advised by Ray Hawkins: <a href="projects/undergraduate_honors_thesis.pdf">Efficiency, Bias, and Decisions; Observations from Sports Betting Exchanges</a>.</p>
+      <p>Undergraduate Student Instructor for <a href="https://cs88-website.github.io/">CS 88</a>, leading weekly labs and writing assignments and exams in Python.</p>
+      <p>Researched international monetary policy rules using PID control.</p>
+    </div>
+  </div>
+  <div class="row">
+    <p>2012 to 2016</p>
+    <div>
+      <h3>Canfield High School</h3>
+      <p>Summa Cum Laude.</p>
+    </div>
+  </div>
 
-		<!-- Main -->
-			<div id="main">
+  <h2>Honors and debate</h2>
+  <ul class="wins">
+    <li><b>Third place</b>Midwest Trading Competition, University of Chicago</li>
+    <li><b>Tenth place, novice</b>2017 United States University Debating Championship</li>
+    <li><b>Fifth place speaker</b>International Extemp, 2015 Ohio state finals</li>
+    <li><b>Vice President</b>Debate Society of Berkeley, and varsity debater</li>
+    <li><b>Citadel Data Open</b>Selected to compete in the data science competition</li>
+    <li><b>Flow Traders</b>Selected for the Summer Business Course in trading and market making</li>
+  </ul>
+</section>
+</main>
 
-				<!-- One -->
-					<section id="one">
-						<section class="major">
-							<h2> Hi, I'm Alec. </h2>
-						</section>
-						<p> I'm a recent graduate of <strong>UC Berkeley</strong> currently working as a trader in in Philadelphia.
-							 During my time as an undergrad, I studied <strong>Statistics</strong>, <strong>Data Science</strong> and <strong>Economics</strong>. I love to argue, am an avid tennis player, and can recite the first eighty-one digits of π. Below is a deeper look at me, my interests, and my experiences, but if you'd like to learn even more, I'm available at <a class = 'babyblue' href="mailto:alec.kan@berkeley.edu">alec.kan@berkeley.edu</a>. </p>
-						<!-- <ul class="actions">
-							<li><a href="#education" class="button">Resume</a></li>
-							<li><a href="photography" class="button">Photography</a></li>
-							<li><a href="projects" class="button">Projects</a></li>
-						</ul> -->
-					</section>
+<footer id="contact">
+  <a class="mail" href="mailto:alec.kan@berkeley.edu">alec.kan@berkeley.edu</a>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/alexander-kan/">LinkedIn</a>
+    <a href="https://github.com/aleckan11">GitHub</a>
+    <a href="https://twitter.com/aleckan11">Twitter</a>
+    <span>© Alec Kan</span>
+  </div>
+</footer>
 
+<dialog aria-label="Photo">
+  <img alt="">
+  <div><p></p><button type="button" id="prev" aria-label="Previous photo">←</button><button type="button" id="next" aria-label="Next photo">→</button><button type="button" id="close">Close</button></div>
+</dialog>
 
-
-				<!-- Two -->
-				<section id="education">
-						<h2> Education </h2>
-				<div class="row">
-						<div class="column">
-							<a href="https://www.berkeley.edu" class = 'babyblue'> University of California, Berkeley </a>
-								<p> B.A. Statistics - 2016 - 2020 </p>
-							<p> B.A. Data Science - 2016 - 2020 </p>
-						<p> B.A. Economics (Honors) - 2016 - 2020 </p>
-						<p class = 'left-indent'> Advisor: Ray Hawkins <br> <a href="projects/undergraduate_honors_thesis.pdf" class = 'babyblue'> Thesis</a>: Efficiency, Bias, and Decisions; Observations from Sports Betting Exchanges</p>
-						<p> <strong> Teaching </strong> </p>
-						<p class = 'left-indent'> <a href="https://cs88-website.github.io/" class = 'babyblue'>CS 88</a> - Undergraduate Student Instructor: Lead weekly labs and developed assignments and exams covering higher-order functions, recursion, data structures, and object-oriented programming in Python</p>
-
-						<p> <strong> Research </strong> </p>
-						<p class = 'left-indent'> Advisor: Ray Hawkins <br> Optimizing economic rules by examining international monetary policies and their effects using PID Control</p>
-						<br>
-						<a href="https://www.canfield.access-k12.org/1/Home" class = 'babyblue'> Canfield High School </a>
-						<p class = 'left-indent'> 2012-2016: Summa Cum Laude</p>
-						</div>
-						<div class="column">
-							<p> <strong> Coursework </strong></p>
-							<p> Mathematics/Statistics </p>
-							<p class = 'left-indent'>
-								Linear Algebra<br>
-								Differential Equations<br>
-								Multivariate Calculus<br>
-								Probability Theory<br>
-								Statistics Theory<br>
-								Time Series<br>
-								Game Theory<br>
-							</p>
-							<p> Computer Science </p>
-								<p class = 'left-indent'>
-									Computational Structures<br>
-									Data Structures<br>
-									Principles and Techniques of Data Science<br>
-									Artificial Intelligence<br>
-									Machine Learning<br>
-							</p>
-							<p> Economics </p>
-								<p class = 'left-indent'>
-									Microeconomics<br>
-									Macroeconomics<br>
-									Econometrics<br>
-									Global Poverty and Impact Evaluation<br>
-							</p>
-						</div>
-				</div>
-					</section>
-
-					<!-- Three -->
-					<section id="experience">
-							<h2> Experience </h2>
-								<a href="https://www.sig.com" class = 'babyblue'> Susquehanna International Group </a>
-									<p> <strong> Quantitative Trader Intern - Philadelphia, PA - Summer 2019 </strong> </p>
-									<p class = 'left-indent'>
-										Learned concepts of option pricing theory as well as poker through lectures and open outcry mock trading sessions
-										<br> Assisted and shadowed traders on the Macro Trading Desk, and conducted a quantitative research project
-										<br> Utilized natural language processing and machine learning techniques to examine and classify news headlines
-								</p>
-								<br>
-
-								<a href="https://data.berkeley.edu/education/modules" class = 'babyblue'>UC Berkeley Division of Data Sciences</a>
-								<p> <strong> Team Lead - Berkeley, CA - 2017 - 2020 </strong> </p>
-								<p class = 'left-indent'>
-								Work alongside Berkeley faculty members to better integrate data science into the classroom<br>
-								Lead team developing data science modules for History 159B and Rhetoric 1A and teach material in lecture<br>
-								Created course content for UC Berkeley’s LS88 – Sports Analytics Data Science Connector
-								</p>
-								<br>
-
-								<a href="http://www.credinvest.co" class = 'babyblue'>Cred</a>
-								<a href="https://www.techstars.com/barclays-tel-aviv-program/" class = 'babyblue'>(Barclays/Techstars Accelerator)</a>
-								<p> <strong> Data Science Intern - Tel Aviv, Israel - Summer 2018 </strong> </p>
-								<p class = 'left-indent'>Matched and tagged equities to create more personalized wealth management portfolios based on individual traits<br>
-									Worked on back-end development and creation of Cred API for use by financial institutions<br>
-									Improved scoring algorithm that rates equities on their compatibility with individual portfolios
-								</p>
-								<br>
-
-								<a href="https://fa.morganstanley.com/waypoint/index.htm" class = 'babyblue'>Morgan Stanley</a>
-								<p> <strong> Intern - Youngstown, OH - Summer 2017 </strong> </p>
-									<p class = 'left-indent'>
-										Created client reports as part of the wealth management division<br>
-										Ran portfolio assessments for brokers at the firm<br>
-										Collaborated with coworkers to help optimize and organize portfolios<br>
-										Created filters to better analyze data in order to better monitor investment decisions
-								</p>
-
-						</section>
-
-						<!-- Four -->
-						<!-- <section id="skills">
-								<h2> Skills </h2>
-
-								 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-								<script>
-								jQuery(document).ready(function(){
-								jQuery('.skillbar').each(function(){
-								jQuery(this).find('.skillbar-bar').animate({
-									width:jQuery(this).attr('data-percent')
-								},4000);
-								});
-								});
-								</script>
-
-
-								<p>I'm good with data, public speaking, and some of the stuff below.</p>
-
-								<div class="skillbar clearfix " data-percent="100%">
-								<div class="skillbar-title" style="background: #f6e2a3;"><span>&nbsp; Russian</span></div>
-								<div class="skillbar-bar" style="background: #f6e2a3;"></div>
-								<div class="skill-bar-percent">Fluent</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="90%">
-								<div class="skillbar-title" style="background: #f6a3b7;"><span>&nbsp;Python</span></div>
-								<div class="skillbar-bar" style="background: #f6a3b7;"></div>
-								<div class="skill-bar-percent">Proficient</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="70%">
-								<div class="skillbar-title" style="background: #a3f6e2;"><span>&nbsp;Java</span></div>
-								<div class="skillbar-bar" style="background: #a3f6e2;"></div>
-								<div class="skill-bar-percent">Proficient</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="90%">
-								<div class="skillbar-title" style="background: #f6b9a3;"><span>&nbsp;R</span></div>
-								<div class="skillbar-bar" style="background: #f6b9a3;"></div>
-								<div class="skill-bar-percent">Proficient</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="75%">
-								<div class="skillbar-title" style="background: #e1f6a3;"><span>&nbsp;SQL</span></div>
-								<div class="skillbar-bar" style="background: #e1f6a3;"></div>
-								<div class="skill-bar-percent">Proficient</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="50%">
-								<div class="skillbar-title" style="background: #b9a3f6;"><span>&nbsp;HTML/CSS</span></div>
-								<div class="skillbar-bar" style="background: #b9a3f6;"></div>
-								<div class="skill-bar-percent">Intermediate</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="70%">
-								<div class="skillbar-title" style="background: #a3e1f6;"><span>&nbsp;Excel</span></div>
-								<div class="skillbar-bar" style="background: #a3e1f6;"></div>
-								<div class="skill-bar-percent">Proficient</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="70%">
-								<div class="skillbar-title" style="background: #aeebde;"><span>&nbsp;STATA</span></div>
-								<div class="skillbar-bar" style="background: #aeebde;"></div>
-								<div class="skill-bar-percent">Proficient</div>
-								</div>
-
-								<div class="skillbar clearfix " data-percent="35%">
-								<div class="skillbar-title" style="background: #8ab4c4;"><span>&nbsp;Photography</span></div>
-								<div class="skillbar-bar" style="background: #8ab4c4;"></div>
-								<div class="skill-bar-percent">Beginner</div>
-								</div> -->
-
-
-
-
-							</section>
-
-							<section id="honors">
-									<h2> Honors </h2>
-										<a href="https://midwesttrading.uchicago.edu/" class = 'babyblue'> Midwest Trading Competition </a>
-											<p class = 'left-indent'>
-												Third Place Winner at the premier algorithmic trading competition in the US hosted by Trading Technologies and the University of Chicago
-										</p>
-										<br>
-
-										<a href="http://www.flowtraders.com" class = 'babyblue'>Flow Traders Summer Business Course</a>
-										<p class = 'left-indent'>
-											Selected to participate in a highly selective program designed to provide an introduction to the world of quantitative trading and market making
-										</p>
-										<br>
-
-										<a href="https://www.citadel.com/careers/the-data-open/" class = 'babyblue'>Citadel Data Open</a>
-										<p class = 'left-indent'>
-											Selected to compete in a data science competition hosted by Citadel and Correlation One
-										</p>
-										<br>
-
-										<a href="https://www.usudebate.com/" class = 'babyblue'>United States University Debating Championship</a>
-											<p class = 'left-indent'>
-												Tenth Place in Novice Debate at the 2017 national championship tournament
-										</p>
-										<br>
-
-										<a href="https://sites.google.com/site/ohspeechdebate/home" class = 'babyblue'>Ohio Speech and Debate Association</a>
-										<p class = 'left-indent'>
-											Fifth Place Speaker in International Extemp at 2015 State Finals
-										</p>
-
-								</section>
-
-								<section id="affiliations">
-										<h2> Affiliations </h2>
-											<a href="https://debate.berkeley.edu/" class = 'babyblue'> Debate Society of Berkeley </a>
-												<p> <strong> Vice President & Varsity Debater </strong> </p>
-												<p class = 'left-indent'>
-													Competed in intercollegiate competitions in British Parliamentary and American Parliamentary Debate Formats<br>
-													Tenth Place Novice Debater at 2017 United States University Debating Championship
-											</p>
-<!-- 											<br>
-
-											<a href="https://www.ucbtamid.com/" class = 'babyblue'>TAMID Group at Berkeley</a>
-											<p> <strong> West Coast Director (National Education Committee) & Consultant </strong> </p>
-											<p class = 'left-indent'>
-												Lead new member education of consulting and investment for TAMID member schools on the West Coast<br>
-												Provide strategy and development solutions for Israeli tech startups
-											</p> -->
-
-									</section>
-
-
-
-							<!-- Five -->
-								<section id="photography">
-									<h2>Photography</h2>
-									<div class="row">
-										<article class="col-6 col-12-xsmall work-item">
-											<a href="images/fulls/01.jpg" class="image fit thumb"><img src="images/thumbs/01.jpg" alt="" /></a>
-											<!-- <h3>Haifa, Israel</h3> -->
-										</article>
-										<article class="col-6 col-12-xsmall work-item">
-											<a href="images/fulls/02.jpg" class="image fit thumb"><img src="images/thumbs/02.jpg" alt="" /></a>
-											<!-- <h3>Masada, Israel</h3> -->
-										</article>
-										<article class="col-6 col-12-xsmall work-item">
-											<a href="images/fulls/03.jpg" class="image fit thumb"><img src="images/thumbs/03.jpg" alt="" /></a>
-											<!-- <h3>Tel Aviv, Israel</h3> -->
-										</article>
-										<article class="col-6 col-12-xsmall work-item">
-											<a href="images/fulls/04.jpg" class="image fit thumb"><img src="images/thumbs/04.jpg" alt="" /></a>
-											<!-- <h3>Nitzana, Israel</h3> -->
-										</article>
-										<section id="close" style = 'display:none'>
-											<div class="row">
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/05.jpg" class="image fit thumb"><img src="images/thumbs/05.jpg" alt="" /></a>
-												<!-- <h3>Tel Aviv, Israel</h3> -->
-											</article>
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/06.jpg" class="image fit thumb"><img src="images/thumbs/06.jpg" alt="" /></a>
-												<!-- <h3>Tel Aviv, Israel</h3> -->
-											</article>
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/07.jpg" class="image fit thumb"><img src="images/thumbs/07.jpg" alt="" /></a>
-												<!-- <h3>Jerusalem, Israel</h3> -->
-											</article>
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/08.jpg" class="image fit thumb"><img src="images/thumbs/08.jpg" alt="" /></a>
-												<!-- <h3>Nitzana, Israel</h3> -->
-											</article>
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/09.jpg" class="image fit thumb"><img src="images/thumbs/09.jpg" alt="" /></a>
-												<!-- <h3>Jerusalem, Israel</h3> -->
-											</article>
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/10.jpg" class="image fit thumb"><img src="images/thumbs/10.jpg" alt="" /></a>
-												<!-- <h3>Tel Aviv, Israel</h3> -->
-											</article>
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/11.jpg" class="image fit thumb"><img src="images/thumbs/11.jpg" alt="" /></a>
-												<!-- <h3>Jaffa, Israel</h3> -->
-											</article>
-											<article class="col-6 col-12-xsmall work-item">
-												<a href="images/fulls/12.jpg" class="image fit thumb"><img src="images/thumbs/12.jpg" alt="" /></a>
-												<!-- <h3>Nitzana, Israel</h3> -->
-											</article>
-											</div>
-										</section>
-									</div>
-									<section>
-										<ul class="actions">
-											<li><a onclick="toggle()" class="button">More</a></li>
-										</ul>
-									</section>
-								</section>
-
-				<!-- Six -->
-<!-- 					<section id="updates">
-						<h2>Recent Updates</h2>
-						<div class="row">
-							<article class="col-6 col-12-xsmall work-item">
-								<a class="image fit thumb"><img src="images/thumbs/sig.jpg" alt="" /></a>
-								<h3>Fall 2020</h3>
-								<p> Excited to have the opportunity to begin my career as a Quantitative Trader at Susquehanna International Group.</p>
-							</article>
-						</div>
-					</section> -->
-
-
-			</div>
-
-		<!-- Footer -->
-			<footer id="footer">
-				<div class="inner">
-					<ul class="icons">
-						<li><a href="https://www.linkedin.com/in/alexander-kan/" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://github.com/aleckan11" class="icon fa-github"><span class="label">Github</span></a></li>
-						<li><a href="https://twitter.com/aleckan11" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="mailto:alec.kan@berkeley.edu" class="icon fa-envelope-o"><span class="label">Email</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; Alec Kan</li><li>Design inspired by <a href="http://html5up.net">HTML5 UP</a></li>
-					</ul>
-				</div>
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.poptrox.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-			<script>
-				function toggle() {
-				  var x = document.getElementById("close");
-				  if (x.style.display === "none") {
-				    x.style.display = "block";
-				  } else {
-				    x.style.display = "none";
-				  }
-				}
-			</script>
-
-	</body>
+<script src="assets/site.js"></script>
+</body>
 </html>

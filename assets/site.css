@@ -1,0 +1,98 @@
+@font-face{font-family:"Familjen Grotesk";src:url(fonts/familjen-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
+
+/* The colours of the timelapse: dusk, last light on the rock, evening sky. */
+:root{--dusk:#1c2340;--glow:#f0a27a;--sky:#a9b8ec;--ink:#171c33;--gut:max(5vw,20px,(100vw - 1240px)/2)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--dusk);color:var(--ink);font:17px/1.55 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3,p,ul,figure{margin:0}
+h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;font-weight:600}
+section{padding:clamp(56px,8vw,112px) var(--gut)}
+section>*{max-width:1240px;margin-inline:auto}
+
+/* Timelapse */
+.hero{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:var(--dusk);color:#fff}
+.slide{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity 1.4s}
+.slide.on{opacity:1}
+.slide video,.slide img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;max-width:none}
+.slide.pan img{width:auto;min-width:130vw}
+.slide.on.pan img,.slide.out.pan img{animation:pan 13s linear both}
+.slide.on.zoom img,.slide.out.zoom img{animation:zoom 13s linear both}
+@keyframes pan{from{transform:translateX(calc(130vw - 100%))}to{transform:translateX(calc(100vw - 100%))}}
+@keyframes zoom{to{transform:scale(1.09)}}
+.hero.paused .slide img{animation-play-state:paused}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#141a3380,#141a3300 55%,#141a3300 70%,#141a33b0)}
+.hero header{position:absolute;z-index:1;inset:0 0 auto;padding:clamp(20px,3vw,36px) var(--gut)}
+nav{display:flex;gap:clamp(16px,2.4vw,32px);justify-content:flex-end}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+h1{font-size:clamp(68px,13vw,184px);line-height:.95;letter-spacing:-.045em;font-weight:600;margin-top:clamp(16px,3vh,40px)}
+.word{font-size:clamp(24px,3.2vw,42px);line-height:1.3;margin-top:.3em;height:1.3em}
+.word span{display:inline-block;white-space:nowrap;overflow:hidden;vertical-align:bottom;border-right:2px solid;padding-right:.15em;clip-path:inset(0 0 0 0)}
+.reel{position:absolute;z-index:1;inset:auto 0 0;padding:0 var(--gut) clamp(16px,3vw,32px);display:flex;gap:clamp(12px,2vw,28px);align-items:flex-end}
+.reel ul{display:flex;flex:1;gap:inherit;list-style:none;padding:0;max-width:760px}
+.reel li{flex:1}
+.reel li button{width:100%;min-height:44px;text-align:left;font-size:15px;line-height:1.25;padding-bottom:10px;display:flex;align-items:flex-end;border-bottom:2px solid #ffffff66;position:relative}
+.reel li button::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:#fff;transform:scaleX(var(--p,0));transform-origin:left}
+.reel>button{flex:none;width:44px;height:44px;margin-left:auto;display:grid;place-items:center}
+.reel svg{width:22px;fill:currentColor}
+.play,.paused .pause{display:none}.paused .play{display:block}
+
+/* About */
+.about{background:var(--glow)}
+.about>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:center}
+.about img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.about p{font-size:clamp(19px,1.9vw,25px);line-height:1.45;margin-top:1em;max-width:34em}
+
+/* Photos */
+.photos{background:var(--dusk);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:dense;gap:clamp(6px,.8vw,12px);margin-top:clamp(24px,3vw,44px)}
+.grid button{aspect-ratio:3/2;overflow:hidden;position:relative;background:#2a3358}
+.grid .big{grid-area:span 2/span 2;aspect-ratio:auto}
+.grid .wide{grid-column:1/-1;aspect-ratio:4/1}
+.grid img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .6s}
+.grid button:hover img{transform:scale(1.03)}
+.grid :focus-visible{outline-color:var(--glow)}
+dialog{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#0d1122;color:#fff}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog img{width:100%;height:100%;object-fit:contain}
+dialog div{display:flex;align-items:center;gap:4px;padding:8px var(--gut) max(12px,env(safe-area-inset-bottom))}
+dialog p{flex:1}
+dialog button{min-width:48px;height:48px;padding:0 10px}
+
+/* Work and school */
+.past{background:#fff}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px 40px;padding-top:clamp(24px,2.6vw,36px)}
+h2+.row{padding-top:clamp(32px,4vw,56px)}
+.row>p{color:#565d7c}
+.row h3{font-size:clamp(21px,1.9vw,26px);line-height:1.2;font-weight:600}
+.row div p{margin-top:.45em;max-width:42em}
+.past h2:not(:first-child){margin-top:clamp(64px,8vw,112px)}
+.wins{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:32px 40px;margin-top:clamp(28px,3.4vw,48px)}
+.wins b{display:block;font-size:clamp(21px,1.9vw,26px);line-height:1.2;font-weight:600;margin-bottom:.35em}
+
+footer{background:var(--sky);padding:clamp(48px,7vw,96px) var(--gut) clamp(28px,3vw,40px)}
+footer>*{max-width:1240px;margin-inline:auto}
+footer .mail{display:block;width:fit-content;font-size:clamp(24px,4.6vw,60px);line-height:1.1;letter-spacing:-.02em;font-weight:600;overflow-wrap:anywhere}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:clamp(28px,4vw,56px)}
+footer .links a{padding:10px 0}
+footer .links span{margin-left:auto;padding:10px 0}
+
+@media(max-width:700px){
+  .about>div,.row{grid-template-columns:minmax(0,1fr)}
+  .about img{max-width:300px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid .big{grid-area:auto/span 2;aspect-ratio:3/2}
+  .grid .wide{aspect-ratio:3/1}
+  .hero nav{justify-content:flex-start}
+  footer .links span{margin-left:0;width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::after{animation:none!important;transition:none!important}
+}
